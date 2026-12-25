@@ -1,0 +1,16 @@
+regime,variant,AUPRC,AUROC,TPR@1FP/h,TPR@10FP/h
+D1_multiday_p1,L2_base,0.923,0.8832,0.5849,0.6911
+D1_multiday_p1,L2+CoreNorm,0.923,0.8832,0.5849,0.6911
+D1_multiday_p1,L2+CoreNorm+MW,0.9101,0.8688,0.5641,0.5958
+D1_multiday_p1,L2+CoreNorm+PktP90,0.9343,0.8999,0.6581,0.7424
+D1_multiday_p1,L2+_Full(Core+PktP90+N+MW),0.9279,0.8902,0.6947,0.7179
+D2_day23_zs,L2_base,0.8973,0.7732,0.136,0.1516
+D2_day23_zs,L2+CoreNorm,0.9111,0.7618,0.2034,0.3381
+D2_day23_zs,L2+CoreNorm+MW,0.9017,0.7408,0.3045,0.3081
+D2_day23_zs,L2+CoreNorm+PktP90,0.9424,0.823,0.3526,0.5969
+D2_day23_zs,L2+_Full(Core+PktP90+N+MW),0.9324,0.7979,0.3369,0.5764
+D2_day23_recal,L2_base,0.911,0.748,0.3815,0.4609
+D2_day23_recal,L2+CoreNorm,0.911,0.748,0.3815,0.4609
+D2_day23_recal,L2+CoreNorm+MW,0.9068,0.741,0.4344,0.4585
+D2_day23_recal,L2+CoreNorm+PktP90,0.9536,0.8529,0.142,0.698
+D2_day23_recal,L2+_Full(Core+PktP90+N+MW),0.953,0.8502,0.3069,0.6968

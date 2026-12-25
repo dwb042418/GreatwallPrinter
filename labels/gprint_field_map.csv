@@ -1,0 +1,50 @@
+﻿column,group,source,unit,kind,a_case_mapping,view,notes
+epoch,time_cpu,date +%s,second,instant,all,H,整数秒且同秒内重复;仅诊断;切分必须用local_recv_epoch_ns
+cpu_pct,time_cpu,/proc/stat delta,percent,derived,A08;A09;benign_print,H,区间平均非瞬时;重连后首行-1;双核合计;常驻监控使idle约13-14%
+cpu_user,time_cpu,/proc/stat,jiffies,cumulative,A08;A09,H,累计值;分析端按任意窗口重算
+cpu_sys,time_cpu,/proc/stat,jiffies,cumulative,A03;A08,H,累计值
+cpu_idle,time_cpu,/proc/stat,jiffies,cumulative,A08,H,累计值
+cpu_iowait,time_cpu,/proc/stat,jiffies,cumulative,A03;A09,H,高=IO瓶颈;区分在算与在写盘
+cpu_softirq,time_cpu,/proc/stat,jiffies,cumulative,A01;A04;A06,H,高=网络中断密集
+intr,time_cpu,/proc/stat,count,cumulative,A06;A08,H,累计中断次数
+ctxt,time_cpu,/proc/stat,count,cumulative,A03;A08,H,累计上下文切换
+procs_running,time_cpu,/proc/stat,count,instant,A03;A04;A08,H,运行态进程数
+mem_total,memory,/proc/meminfo,KB,instant,metadata,H,设备常量
+mem_free,memory,/proc/meminfo,KB,instant,A03;A08,H,完全空闲
+mem_avail,memory,/proc/meminfo,KB,instant,A03;A08,H,比free更能反映真实余量
+mem_cached,memory,/proc/meminfo,KB,instant,A09;benign_print,H,打印任务显著占用
+net_rx_bytes,network,/proc/net/dev,byte,cumulative,A01;A03;A07,H,非lo汇总;段内末值减首值
+net_rx_pkts,network,/proc/net/dev,packet,cumulative,A01;A06,H,与bytes比值区分小包扫描与大包外带
+net_tx_bytes,network,/proc/net/dev,byte,cumulative,A04;A06;A07,H,关键污染项:SSH流式转发约1KB/s高于idle背景73B/s;必须用N视图交叉扣减
+net_tx_pkts,network,/proc/net/dev,packet,cumulative,A04;A06;A07,H,扫描小包多;外带大包多
+tcp_active,tcp_snmp,/proc/net/snmp,count,cumulative,A01;A04;A06;A07,H,打印机无正当理由主动外连;非零可疑
+tcp_passive,tcp_snmp,/proc/net/snmp,count,cumulative,A01;benign_web,H,被动接受连接
+tcp_attemptfails,tcp_snmp,/proc/net/snmp,count,cumulative,A06,H,扫描会拉高
+tcp_currestab,tcp_snmp,/proc/net/snmp,count,instant,A01;A04,H,当前已建立连接数
+tcp_retrans,tcp_snmp,/proc/net/snmp,count,cumulative,A06;A07,H,重传报文数
+tcp_outrsts,tcp_snmp,/proc/net/snmp,count,cumulative,A06,H,扫描或被拒绝会拉高
+tcp_insegs,tcp_snmp,/proc/net/snmp,segment,cumulative,A01;A06,H,收到的TCP段总数
+conn_total,conn_state,/proc/net/tcp,socket,instant,A01;A04;A06,H,套接字总数
+conn_estab,conn_state,/proc/net/tcp,socket,instant,A01;A04,H,状态01
+conn_synsent,conn_state,/proc/net/tcp,socket,instant,A01;A06,H,状态02;非零=正在主动外连
+conn_timewait,conn_state,/proc/net/tcp,socket,instant,A06,H,状态06;扫描后短连接残留
+conn_listen,conn_state,/proc/net/tcp,socket,instant,A05;A02,H,状态0A;实测固定4个:22/80/9100/16002;出现第5个=后门;修正A05全盲判断
+conn_closewait,conn_state,/proc/net/tcp,socket,instant,A01;A04,H,状态08
+disk_rd_ios,disk,/proc/diskstats,ios,cumulative,A03;A07,H,非loop/ram汇总
+disk_wr_ios,disk,/proc/diskstats,ios,cumulative,A03;A05;benign_fwupdate,H,固件写入与日志写入会拉高;对应F视图
+disk_io_ticks,disk,/proc/diskstats,ms,cumulative,A03;A09,H,设备累计忙ticks
+load1,system,/proc/loadavg,ratio,instant,A08;A09,H,1分钟平均负载
+uptime,system,/proc/uptime,second,cumulative,A05;T06,H,突然变小=设备重启过或清痕迹
+busy,firmware,zzlcd.out state,boolean,instant,DO_NOT_USE,H,实测恒FALSE;判断忙闲不可靠;数据字典必须标注无效
+pa,firmware,zzlcd.out state,enum,instant,A09;benign_print,H,pa=0或1空闲;其它忙;这才是可用的忙闲信号
+toner,firmware,zzlcd.out state,level,instant,DO_NOT_USE,H,实测-1=固件不上报
+drum,firmware,zzlcd.out state,level,instant,DO_NOT_USE,H,实测-1=固件不上报
+allprintcount,firmware,zzlcd.out state,page,cumulative,A09;all_benign_print,H,累计打印页数只增;递增=真在出纸;旧稿s_print门控源于此
+pex,firmware,zzlcd.out state,bitmask,instant,A09;benign_print,H,28位故障字组合非二值;pex!=0=存在任一异常状态位;不等于缺纸;0x400卡纸须重采
+lastjob_ok,firmware,zzlcd.out state,boolean,instant,A09;benign_print,H,上一打印作业是否成功;收数据但没出纸的物理链路判据
+hasscf,firmware,zzlcd.out state,boolean,instant,metadata,H,有第二纸盒时纸盒空要看0x4位而非0x2000000
+jobname,firmware,zzlcd.out state,string,instant,A09;all_benign_print,H,MFP独有待证线索;含逗号已消毒为下划线
+jobuser,firmware,zzlcd.out state,string,instant,A09;all_benign_print,H,发起作业的用户;公开数据集需脱敏
+jobmachine,firmware,zzlcd.out state,string,instant,A09;all_benign_print,H,发起作业的机器;公开数据集需脱敏或映射到192.0.2.0/24
+local_recv_epoch_ns,pc_time,stream_collect.py,nanosecond,instant,all,H,PC接收墙钟Unix纳秒;与marks同源;切分唯一依据
+local_recv_monotonic_ns,pc_time,stream_collect.py,nanosecond,instant,all,H,PC单调时钟;不受校时影响;同一SSH块内多行共享时间戳

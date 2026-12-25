@@ -1,0 +1,10 @@
+method,fit_ms,inf_us_per_win,model_kb,n_params
+L0_naive_rule,0.0,0.71,0.1,
+L1_ewma,0.8,0.61,1.54,
+L1_cusum,0.8,0.54,1.54,
+L2_js_fusion,0.8,7.11,1.54,
+L2p_core_mw,1.2,8.54,1.89,42
+L3_isolation_forest,144.55,17.08,2601.55,
+L3b_ocsvm,1.68,2.26,7.19,
+L3c_mlp_ae,1064.66,1.16,7.37,979
+L3d_gru_ae,778.42,5.87,18.51,3490

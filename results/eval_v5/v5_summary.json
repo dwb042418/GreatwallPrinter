@@ -1,0 +1,103 @@
+{
+  "suite_version": "v5_subwindow_pkt_p90",
+  "generated_at": "2026-12-15T02:19:16+00:00",
+  "protocol_sha16": "5d1155815424e11d",
+  "frozen_calibration_sha256": "e4f92adebd9e61f06efb309773a5fd38bde3aa0be3889853748a0f06d2eb39df",
+  "cost_audit": {
+    "L0_naive_rule": {
+      "fit_ms": 0.0,
+      "inf_us_per_win": 0.71,
+      "model_kb": 0.1
+    },
+    "L1_ewma": {
+      "fit_ms": 0.8,
+      "inf_us_per_win": 0.61,
+      "model_kb": 1.54
+    },
+    "L1_cusum": {
+      "fit_ms": 0.8,
+      "inf_us_per_win": 0.54,
+      "model_kb": 1.54
+    },
+    "L2_js_fusion": {
+      "fit_ms": 0.8,
+      "inf_us_per_win": 7.11,
+      "model_kb": 1.54
+    },
+    "L2p_core_mw": {
+      "fit_ms": 1.2,
+      "inf_us_per_win": 8.54,
+      "model_kb": 1.89,
+      "n_params": 42
+    },
+    "L3_isolation_forest": {
+      "fit_ms": 144.55,
+      "inf_us_per_win": 17.08,
+      "model_kb": 2601.55
+    },
+    "L3b_ocsvm": {
+      "fit_ms": 1.68,
+      "inf_us_per_win": 2.26,
+      "model_kb": 7.19
+    },
+    "L3c_mlp_ae": {
+      "fit_ms": 1064.66,
+      "inf_us_per_win": 1.16,
+      "model_kb": 7.37,
+      "n_params": 979
+    },
+    "L3d_gru_ae": {
+      "fit_ms": 778.42,
+      "inf_us_per_win": 5.87,
+      "model_kb": 18.51,
+      "n_params": 3490
+    }
+  },
+  "mcnemar_tests": {
+    "D2_ZS_L2p_vs_L2@1": {
+      "b_A_only": 167,
+      "c_B_only": 0,
+      "p_value": 1.0691058840368783e-50
+    },
+    "D2_ZS_L2p_vs_GRU@1": {
+      "b_A_only": 88,
+      "c_B_only": 115,
+      "p_value": 0.06776079349097897
+    },
+    "D2_ZS_L2p_vs_OCSVM@1": {
+      "b_A_only": 280,
+      "c_B_only": 0,
+      "p_value": 1.0295115178936058e-84
+    },
+    "D2_Rec_L2p_vs_L2@1": {
+      "b_A_only": 1,
+      "c_B_only": 63,
+      "p_value": 7.047314121155779e-18
+    },
+    "D2_Rec_L2p_vs_GRU@1": {
+      "b_A_only": 102,
+      "c_B_only": 5,
+      "p_value": 1.3764814213678804e-24
+    },
+    "D2_Rec_L2p_vs_OCSVM@1": {
+      "b_A_only": 1,
+      "c_B_only": 217,
+      "p_value": 1.039764668160698e-63
+    },
+    "D2_Rec_L2p_vs_MLPAE@1": {
+      "b_A_only": 5,
+      "c_B_only": 38,
+      "p_value": 2.4995097192004323e-07
+    },
+    "D2_L2p_Rec_vs_ZS@1": {
+      "b_A_only": 0,
+      "c_B_only": 25,
+      "p_value": 5.960464477539063e-08
+    },
+    "D1_RevZS_L2p_vs_L2@1": {
+      "b_A_only": 61,
+      "c_B_only": 19,
+      "p_value": 2.7318699228822653e-06
+    }
+  }
+}

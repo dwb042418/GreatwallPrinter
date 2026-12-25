@@ -1,0 +1,12 @@
+{
+  "version": "1.0",
+  "frozen_at": "2026-11-30T02:43:23+00:00",
+  "protocol_version": "1.0",
+  "calibration_runs": [
+    "D1_20261127_B01_r001"
+  ],
+  "tx_base_bps": 12179.665,
+  "tau_source": "benign calibration 99.9 percentile (computed in evaluation/baselines.py)",
+  "no_test_peeking": true,
+  "note": "Frozen BEFORE E7 cross-device transfer. D2 data must never enter training or calibration. A static 8.8 KB / 60 s baseline is forbidden."
+}

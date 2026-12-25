@@ -1,0 +1,6 @@
+{
+  "version": "1.0",
+  "gprint_source": null,
+  "dataset_root": "archive/runs",
+  "results_root": "outputs"
+}

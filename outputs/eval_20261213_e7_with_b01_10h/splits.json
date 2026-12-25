@@ -1,0 +1,3291 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-12-13T09:11:05+00:00",
+  "protocol_version": "1.0",
+  "frozen_sha256": "e4f92adebd9e61f06efb309773a5fd38bde3aa0be3889853748a0f06d2eb39df",
+  "frozen_file": "outputs/calibration_frozen.json",
+  "n_runs": 364,
+  "counts": {
+    "calibration": 1,
+    "train": 127,
+    "test": 236
+  },
+  "runs": [
+    {
+      "run_id": "D1_20261127_B01_r001",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 1,
+      "split": "calibration",
+      "reason": "D1 day1 benign-only calibration"
+    },
+    {
+      "run_id": "D1_20261130_B05_r001",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 4,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261130_B05_r002",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 4,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261130_B05_r003",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 4,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261130_B05_r004",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 4,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261130_NEW_A01_r001",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261130_NEW_A01_r002",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261130_NEW_A01_r003",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261130_NEW_A01_r004",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261130_NEW_A02_r001",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261130_NEW_A02_r002",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261130_NEW_A02_r003",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261130_NEW_A02_r004",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261130_NEW_A03_r001",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261130_NEW_A03_r002",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261130_NEW_A03_r003",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261130_NEW_A03_r004",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261130_NEW_A04_r001",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261130_NEW_A04_r002",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261130_NEW_A04_r003",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261130_NEW_A04_r004",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261130_NEW_A05_r001",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261130_NEW_A05_r002",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261130_NEW_A05_r003",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261130_NEW_A05_r004",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261130_NEW_A06_r002",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261130_NEW_A06_r003",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261130_NEW_A06_r004",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261130_NEW_A06_r005",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261130_NEW_A07_r002",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261130_NEW_A07_r003",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261130_NEW_A07_r004",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261130_NEW_A07_r005",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261130_NEW_A08_r002",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261130_NEW_A08_r003",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261130_NEW_A08_r004",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261130_NEW_A08_r005",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261130_T01_r001",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261130_T01_r002",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261130_T01_r003",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261130_T01_r004",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261130_T02_r001",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261130_T02_r002",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261130_T02_r003",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261130_T02_r004",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261130_T04_r001",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261130_T04_r002",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261130_T04_r003",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261130_T04_r004",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261201_B02_r001",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 5,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261201_B02_r002",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 5,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261201_B02_r003",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 5,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261201_B02_r004",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 5,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261201_B03_r002",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 5,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261201_B03_r003",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 5,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261201_B03_r005",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 5,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261201_B03_r006",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 5,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261201_B05_r001",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 5,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261201_B05_r002",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 5,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261201_B05_r003",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 5,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261201_B07_r001",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 5,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261201_B07_r002",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 5,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261201_B07_r003",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 5,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261201_B07_r004",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 5,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261201_B08_r002",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 5,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261201_B08_r003",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 5,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261201_B08_r004",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 5,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261201_B08_r005",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 5,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261201_NEW_A01_r001",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 5,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261201_NEW_A01_r002",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 5,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261201_NEW_A01_r003",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 5,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261201_NEW_A02_r001",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 5,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261201_NEW_A02_r002",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 5,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261201_NEW_A02_r003",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 5,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261201_NEW_A03_r001",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 5,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261201_NEW_A03_r002",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 5,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261201_NEW_A03_r003",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 5,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261201_NEW_A04_r001",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 5,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261201_NEW_A04_r002",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 5,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261201_NEW_A04_r003",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 5,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261201_NEW_A05_r001",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 5,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261201_NEW_A05_r002",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 5,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261201_NEW_A05_r003",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 5,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261201_NEW_A06_r001",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 5,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261201_NEW_A06_r002",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 5,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261201_NEW_A06_r003",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 5,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261201_NEW_A07_r001",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 5,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261201_NEW_A07_r002",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 5,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261201_NEW_A07_r003",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 5,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261201_NEW_A08_r001",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 5,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261201_NEW_A08_r002",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 5,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261201_NEW_A08_r003",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 5,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261201_NEW_A09_r001",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 5,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261201_NEW_A09_r002",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 5,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261201_NEW_A09_r003",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 5,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261201_NEW_A09_r004",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 5,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261201_T01_r001",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 5,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261201_T01_r002",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 5,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261201_T01_r003",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 5,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261201_T02_r001",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 5,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261201_T02_r002",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 5,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261201_T02_r003",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 5,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261201_T03_r001",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 5,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261201_T03_r002",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 5,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261201_T03_r003",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 5,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261201_T03_r004",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 5,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261201_T04_r001",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 5,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261201_T04_r002",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 5,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261201_T04_r003",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 5,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261202_B02_r001",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 6,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261202_B02_r002",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 6,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261202_B02_r003",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 6,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261202_B03_r001",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 6,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261202_B03_r002",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 6,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261202_B03_r003",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 6,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261202_B03_r004",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 6,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261202_B07_r001",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 6,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261202_B07_r002",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 6,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261202_B07_r003",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 6,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261202_B08_r001",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 6,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261202_B08_r002",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 6,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261202_B08_r003",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 6,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261202_T03_r001",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 6,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261202_T03_r002",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 6,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261202_T03_r003",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 6,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261203_NEW_A09_r001",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 7,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261203_NEW_A09_r002",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 7,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261203_NEW_A09_r003",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 7,
+      "split": "train",
+      "reason": "D1 earlier days"
+    },
+    {
+      "run_id": "D1_20261204_B02_r001",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 8,
+      "split": "test",
+      "reason": "D1 final day, forward-in-time"
+    },
+    {
+      "run_id": "D1_20261204_B02_r002",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 8,
+      "split": "test",
+      "reason": "D1 final day, forward-in-time"
+    },
+    {
+      "run_id": "D1_20261204_B02_r003",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 8,
+      "split": "test",
+      "reason": "D1 final day, forward-in-time"
+    },
+    {
+      "run_id": "D1_20261204_B03_r001",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 8,
+      "split": "test",
+      "reason": "D1 final day, forward-in-time"
+    },
+    {
+      "run_id": "D1_20261204_B03_r002",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 8,
+      "split": "test",
+      "reason": "D1 final day, forward-in-time"
+    },
+    {
+      "run_id": "D1_20261204_B03_r003",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 8,
+      "split": "test",
+      "reason": "D1 final day, forward-in-time"
+    },
+    {
+      "run_id": "D1_20261204_B05_r003",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 8,
+      "split": "test",
+      "reason": "D1 final day, forward-in-time"
+    },
+    {
+      "run_id": "D1_20261204_B05_r004",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 8,
+      "split": "test",
+      "reason": "D1 final day, forward-in-time"
+    },
+    {
+      "run_id": "D1_20261204_B05_r005",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 8,
+      "split": "test",
+      "reason": "D1 final day, forward-in-time"
+    },
+    {
+      "run_id": "D1_20261204_B07_r001",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 8,
+      "split": "test",
+      "reason": "D1 final day, forward-in-time"
+    },
+    {
+      "run_id": "D1_20261204_B07_r002",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 8,
+      "split": "test",
+      "reason": "D1 final day, forward-in-time"
+    },
+    {
+      "run_id": "D1_20261204_B07_r003",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 8,
+      "split": "test",
+      "reason": "D1 final day, forward-in-time"
+    },
+    {
+      "run_id": "D1_20261204_B08_r001",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 8,
+      "split": "test",
+      "reason": "D1 final day, forward-in-time"
+    },
+    {
+      "run_id": "D1_20261204_B08_r002",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 8,
+      "split": "test",
+      "reason": "D1 final day, forward-in-time"
+    },
+    {
+      "run_id": "D1_20261204_B08_r003",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 8,
+      "split": "test",
+      "reason": "D1 final day, forward-in-time"
+    },
+    {
+      "run_id": "D1_20261204_NEW_A01_r001",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 8,
+      "split": "test",
+      "reason": "D1 final day, forward-in-time"
+    },
+    {
+      "run_id": "D1_20261204_NEW_A01_r002",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 8,
+      "split": "test",
+      "reason": "D1 final day, forward-in-time"
+    },
+    {
+      "run_id": "D1_20261204_NEW_A01_r003",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 8,
+      "split": "test",
+      "reason": "D1 final day, forward-in-time"
+    },
+    {
+      "run_id": "D1_20261204_NEW_A02_r001",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 8,
+      "split": "test",
+      "reason": "D1 final day, forward-in-time"
+    },
+    {
+      "run_id": "D1_20261204_NEW_A02_r002",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 8,
+      "split": "test",
+      "reason": "D1 final day, forward-in-time"
+    },
+    {
+      "run_id": "D1_20261204_NEW_A02_r003",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 8,
+      "split": "test",
+      "reason": "D1 final day, forward-in-time"
+    },
+    {
+      "run_id": "D1_20261204_NEW_A03_r001",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 8,
+      "split": "test",
+      "reason": "D1 final day, forward-in-time"
+    },
+    {
+      "run_id": "D1_20261204_NEW_A03_r002",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 8,
+      "split": "test",
+      "reason": "D1 final day, forward-in-time"
+    },
+    {
+      "run_id": "D1_20261204_NEW_A03_r003",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 8,
+      "split": "test",
+      "reason": "D1 final day, forward-in-time"
+    },
+    {
+      "run_id": "D1_20261204_NEW_A04_r001",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 8,
+      "split": "test",
+      "reason": "D1 final day, forward-in-time"
+    },
+    {
+      "run_id": "D1_20261204_NEW_A04_r002",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 8,
+      "split": "test",
+      "reason": "D1 final day, forward-in-time"
+    },
+    {
+      "run_id": "D1_20261204_NEW_A04_r003",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 8,
+      "split": "test",
+      "reason": "D1 final day, forward-in-time"
+    },
+    {
+      "run_id": "D1_20261204_NEW_A05_r001",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 8,
+      "split": "test",
+      "reason": "D1 final day, forward-in-time"
+    },
+    {
+      "run_id": "D1_20261204_NEW_A05_r002",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 8,
+      "split": "test",
+      "reason": "D1 final day, forward-in-time"
+    },
+    {
+      "run_id": "D1_20261204_NEW_A05_r003",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 8,
+      "split": "test",
+      "reason": "D1 final day, forward-in-time"
+    },
+    {
+      "run_id": "D1_20261204_NEW_A06_r001",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 8,
+      "split": "test",
+      "reason": "D1 final day, forward-in-time"
+    },
+    {
+      "run_id": "D1_20261204_NEW_A06_r002",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 8,
+      "split": "test",
+      "reason": "D1 final day, forward-in-time"
+    },
+    {
+      "run_id": "D1_20261204_NEW_A06_r003",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 8,
+      "split": "test",
+      "reason": "D1 final day, forward-in-time"
+    },
+    {
+      "run_id": "D1_20261204_NEW_A07_r001",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 8,
+      "split": "test",
+      "reason": "D1 final day, forward-in-time"
+    },
+    {
+      "run_id": "D1_20261204_NEW_A07_r002",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 8,
+      "split": "test",
+      "reason": "D1 final day, forward-in-time"
+    },
+    {
+      "run_id": "D1_20261204_NEW_A07_r003",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 8,
+      "split": "test",
+      "reason": "D1 final day, forward-in-time"
+    },
+    {
+      "run_id": "D1_20261204_NEW_A08_r001",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 8,
+      "split": "test",
+      "reason": "D1 final day, forward-in-time"
+    },
+    {
+      "run_id": "D1_20261204_NEW_A08_r002",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 8,
+      "split": "test",
+      "reason": "D1 final day, forward-in-time"
+    },
+    {
+      "run_id": "D1_20261204_NEW_A08_r003",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 8,
+      "split": "test",
+      "reason": "D1 final day, forward-in-time"
+    },
+    {
+      "run_id": "D1_20261204_NEW_A09_r001",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 8,
+      "split": "test",
+      "reason": "D1 final day, forward-in-time"
+    },
+    {
+      "run_id": "D1_20261204_NEW_A09_r002",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 8,
+      "split": "test",
+      "reason": "D1 final day, forward-in-time"
+    },
+    {
+      "run_id": "D1_20261204_NEW_A09_r003",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 8,
+      "split": "test",
+      "reason": "D1 final day, forward-in-time"
+    },
+    {
+      "run_id": "D1_20261204_T01_r001",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 8,
+      "split": "test",
+      "reason": "D1 final day, forward-in-time"
+    },
+    {
+      "run_id": "D1_20261204_T01_r002",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 8,
+      "split": "test",
+      "reason": "D1 final day, forward-in-time"
+    },
+    {
+      "run_id": "D1_20261204_T01_r003",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 8,
+      "split": "test",
+      "reason": "D1 final day, forward-in-time"
+    },
+    {
+      "run_id": "D1_20261204_T02_r001",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 8,
+      "split": "test",
+      "reason": "D1 final day, forward-in-time"
+    },
+    {
+      "run_id": "D1_20261204_T02_r002",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 8,
+      "split": "test",
+      "reason": "D1 final day, forward-in-time"
+    },
+    {
+      "run_id": "D1_20261204_T02_r003",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 8,
+      "split": "test",
+      "reason": "D1 final day, forward-in-time"
+    },
+    {
+      "run_id": "D1_20261204_T03_r001",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 8,
+      "split": "test",
+      "reason": "D1 final day, forward-in-time"
+    },
+    {
+      "run_id": "D1_20261204_T03_r002",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 8,
+      "split": "test",
+      "reason": "D1 final day, forward-in-time"
+    },
+    {
+      "run_id": "D1_20261204_T03_r003",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 8,
+      "split": "test",
+      "reason": "D1 final day, forward-in-time"
+    },
+    {
+      "run_id": "D1_20261204_T04_r001",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 8,
+      "split": "test",
+      "reason": "D1 final day, forward-in-time"
+    },
+    {
+      "run_id": "D1_20261204_T04_r002",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 8,
+      "split": "test",
+      "reason": "D1 final day, forward-in-time"
+    },
+    {
+      "run_id": "D1_20261204_T04_r003",
+      "device_id": "D1",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 8,
+      "split": "test",
+      "reason": "D1 final day, forward-in-time"
+    },
+    {
+      "run_id": "D2_20261210_B01_r001",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 1,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261210_B01_r002",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 1,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261210_B02_r001",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 1,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261210_B02_r006",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 1,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261210_B02_r010",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 1,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261210_B03_r001",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 1,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261210_B03_r002",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 1,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261210_B03_r004",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 1,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261210_B05_r002",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 1,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261210_B05_r003",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 1,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261210_B07_r002",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 1,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261210_B07_r003",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 1,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261210_B07_r004",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 1,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261210_B08_r001",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 1,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261210_B08_r003",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 1,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261210_B08_r012",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 1,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261210_NEW_A01_r001",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 1,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261210_NEW_A01_r002",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 1,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261210_NEW_A01_r003",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 1,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261210_NEW_A02_r001",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 1,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261210_NEW_A02_r002",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 1,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261210_NEW_A02_r003",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 1,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261210_NEW_A03_r001",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 1,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261210_NEW_A03_r002",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 1,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261210_NEW_A03_r003",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 1,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261210_NEW_A04_r001",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 1,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261210_NEW_A04_r002",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 1,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261210_NEW_A04_r003",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 1,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261210_NEW_A05_r001",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 1,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261210_NEW_A05_r002",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 1,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261210_NEW_A05_r003",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 1,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261210_NEW_A06_r001",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 1,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261210_NEW_A06_r002",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 1,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261210_NEW_A06_r003",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 1,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261210_NEW_A07_r001",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 1,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261210_NEW_A07_r002",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 1,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261210_NEW_A07_r003",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 1,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261210_NEW_A08_r001",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 1,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261210_NEW_A08_r002",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 1,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261210_NEW_A08_r003",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 1,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261210_NEW_A09_r003",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 1,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261210_NEW_A09_r004",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 1,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261210_NEW_A09_r005",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 1,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261210_T01_r001",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 1,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261210_T01_r002",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 1,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261210_T01_r003",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 1,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261210_T02_r001",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 1,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261210_T02_r002",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 1,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261210_T02_r003",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 1,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261210_T03_r001",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 1,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261210_T03_r002",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 1,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261210_T03_r003",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 1,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261210_T04_r001",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 1,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261210_T04_r002",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 1,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261210_T04_r003",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 1,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261211_B02_r004",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 2,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261211_B02_r005",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 2,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261211_B02_r006",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 2,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261211_B03_r002",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 2,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261211_B03_r003",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 2,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261211_B03_r004",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 2,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261211_B05_r001",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 2,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261211_B05_r002",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 2,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261211_B05_r003",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 2,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261211_B07_r001",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 2,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261211_B07_r002",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 2,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261211_B07_r003",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 2,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261211_B08_r001",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 2,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261211_B08_r002",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 2,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261211_B08_r003",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 2,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261211_NEW_A01_r001",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 2,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261211_NEW_A01_r002",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 2,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261211_NEW_A01_r003",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 2,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261211_NEW_A02_r001",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 2,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261211_NEW_A02_r002",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 2,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261211_NEW_A02_r003",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 2,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261211_NEW_A03_r001",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 2,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261211_NEW_A03_r002",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 2,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261211_NEW_A03_r003",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 2,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261211_NEW_A04_r001",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 2,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261211_NEW_A04_r002",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 2,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261211_NEW_A04_r003",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 2,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261211_NEW_A05_r001",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 2,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261211_NEW_A05_r002",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 2,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261211_NEW_A05_r003",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 2,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261211_NEW_A06_r001",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 2,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261211_NEW_A06_r003",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 2,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261211_NEW_A06_r004",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 2,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261211_NEW_A07_r001",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 2,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261211_NEW_A07_r002",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 2,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261211_NEW_A07_r003",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 2,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261211_NEW_A08_r001",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 2,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261211_NEW_A08_r002",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 2,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261211_NEW_A08_r003",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 2,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261211_NEW_A09_r001",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 2,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261211_NEW_A09_r002",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 2,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261211_NEW_A09_r003",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 2,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261211_T01_r001",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 2,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261211_T01_r002",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 2,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261211_T01_r003",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 2,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261211_T02_r001",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 2,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261211_T02_r002",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 2,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261211_T02_r003",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 2,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261211_T03_r001",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 2,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261211_T03_r002",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 2,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261211_T03_r003",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 2,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261211_T04_r001",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 2,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261211_T04_r002",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 2,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261211_T04_r003",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 2,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261213_B02_r001",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 4,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261213_B02_r002",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 4,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261213_B02_r003",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 4,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261213_B02_r009",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 4,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261213_B03_r001",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 4,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261213_B03_r002",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 4,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261213_B03_r003",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 4,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261213_B03_r004",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 4,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261213_B05_r001",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 4,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261213_B05_r002",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 4,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261213_B05_r003",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 4,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261213_B05_r004",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 4,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261213_B07_r001",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 4,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261213_B07_r002",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 4,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261213_B07_r003",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 4,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261213_B07_r004",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 4,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261213_B08_r001",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 4,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261213_B08_r002",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 4,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261213_B08_r003",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 4,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261213_B08_r004",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 4,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261213_NEW_A01_r001",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261213_NEW_A01_r002",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261213_NEW_A01_r003",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261213_NEW_A01_r004",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261213_NEW_A02_r001",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261213_NEW_A02_r002",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261213_NEW_A02_r003",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261213_NEW_A02_r004",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261213_NEW_A03_r001",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261213_NEW_A03_r002",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261213_NEW_A03_r003",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261213_NEW_A03_r004",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261213_NEW_A04_r001",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261213_NEW_A04_r002",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261213_NEW_A04_r003",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261213_NEW_A04_r004",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261213_NEW_A05_r001",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261213_NEW_A05_r002",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261213_NEW_A05_r003",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261213_NEW_A05_r004",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261213_NEW_A06_r001",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261213_NEW_A06_r002",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261213_NEW_A06_r003",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261213_NEW_A06_r004",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261213_NEW_A07_r001",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261213_NEW_A07_r002",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261213_NEW_A07_r003",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261213_NEW_A07_r004",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261213_NEW_A08_r001",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261213_NEW_A08_r002",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261213_NEW_A08_r003",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261213_NEW_A08_r004",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261213_NEW_A09_r001",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261213_NEW_A09_r003",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261213_NEW_A09_r005",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261213_NEW_A09_r007",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261213_T01_r001",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261213_T01_r002",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261213_T01_r003",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261213_T01_r004",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261213_T02_r001",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261213_T02_r002",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261213_T02_r003",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261213_T02_r004",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261213_T03_r001",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261213_T03_r002",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261213_T03_r003",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261213_T03_r004",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261213_T04_r001",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261213_T04_r002",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261213_T04_r003",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261213_T04_r004",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": false,
+      "day": 4,
+      "split": "test",
+      "reason": "D2 whole-device held-out"
+    },
+    {
+      "run_id": "D2_20261210_B01_r003",
+      "device_id": "D2",
+      "n_segments": 1,
+      "benign_only": true,
+      "day": 1,
+      "split": "test",
+      "reason": "D2 whole-device held-out (10.64h overnight idle sensitivity)"
+    }
+  ]
+}

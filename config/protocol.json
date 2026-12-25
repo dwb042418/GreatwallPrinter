@@ -1,0 +1,53 @@
+{
+  "protocol_version": "1.0",
+  "_purpose": "A 案『数据集 + 统一评测协议 + 算法基准』的五个固定。改任何一项必须升 protocol_version 并在 outputs/ 留下变更记录。",
+  "fixed_1_data": {
+    "column_definition": "labels/gprint_columns.json",
+    "sampling_hz_target": 10,
+    "time_basis": "local_recv_epoch_ns",
+    "_time_note": "PC 本地纳秒接收时间；不用设备 RTC（重启会回到旧日期）。",
+    "window_seconds": 10,
+    "window_step_seconds": 10,
+    "rate_columns": [
+      "net_rx_bytes", "net_rx_pkts", "net_tx_bytes", "net_tx_pkts",
+      "intr", "ctxt", "disk_rd_ios", "disk_wr_ios", "disk_rd_bytes", "disk_wr_bytes"
+    ],
+    "invalid_columns": {"busy": "恒 FALSE", "toner": "实测 -1", "drum": "实测 -1"},
+    "semantic_note": "pex != 0 表示『存在任一异常状态位』，不是缺纸；paper_state 只作可选特征，绝不作乘性门控。"
+  },
+  "fixed_2_split": {
+    "calibration": "D1 day1 benign only",
+    "train": "D1 时间序，按 run 时间切分，禁止随机打散窗口",
+    "test": "D1 后期时间块 + D2 整台 held-out",
+    "group_key": "device x day",
+    "no_random_window_shuffle": true,
+    "freeze_before": "E7",
+    "frozen_file": "outputs/calibration_frozen.json"
+  },
+  "fixed_3_metrics": {
+    "primary": ["AUPRC", "TPR@1FP/h", "TTD"],
+    "secondary": ["T_blind", "delta_cross", "delta_cal", "view_gain", "tamper_retention"],
+    "fpr_target_per_hour": 1.0,
+    "relaxed_bound_per_hour": 10.0,
+    "_note": "不报 accuracy / AUC=1.000 / 100%；样本量小必须给 Wilson 下界与 block bootstrap CI。"
+  },
+  "fixed_4_scoring": {
+    "entry": "evaluation/score.py",
+    "seed": 20261110,
+    "threshold_from": "benign calibration 99.9 percentile",
+    "bootstrap": {"n": 1000, "stratify_by": "device x day"},
+    "tests": ["McNemar"],
+    "baseline_ladder": ["L0_naive_rule", "L1_ewma", "L1_cusum", "L2_js_fusion", "L3_isolation_forest", "oracle_upper_bound"],
+    "_ladder_note": "oracle 与 S7 阳性对照只用于排除替代解释；L3 缺 sklearn 时标 not_available，不静默替换。"
+  },
+  "fixed_5_tuning": {
+    "train_only": true,
+    "no_test_peeking": true,
+    "fail_run_policy": "保留失败与中断 run，不伪造窗口；缺测记 null 不填 0。",
+    "new_experiment_new_version": true,
+    "claim_guard": {
+      "forbidden_strings": ["100%", "AUC=1.000", "perfect detection"],
+      "max_claim": "under our threat model and observation set"
+    }
+  }
+}

@@ -1,0 +1,36 @@
+﻿scenario,catalog_id,behavior_class,lifecycle_stage,attack_surface,threat_class,benign_load,tamper_flag,record_type,blocked,notes
+SC-N01,B01,benign,B,,benign,idle,none,benign,no,长时空跑/待机，E1 基线
+SC-N02,,benign,B,,benign,,none,benign,need-review,上游场景，E0 后按实际行为确认
+SC-N03,B08,benign,B,,benign,light_print_19p,none,benign,no,轻打印反例：现稿弱对照
+SC-N04,,benign,B,,benign,,none,benign,need-review,上游场景，E0 后按实际行为确认
+SC-N05,B03,benign,B,,benign,large_scan,none,benign,no,大图扫描（图片 PDF）
+SC-N06,B02,benign,B,,benign,print_200p,none,benign,no,200 页连续打印：A09 的等强度对照
+SC-N07,B07,benign,B,,benign,concurrent_print,none,benign,no,多客户端并发打印
+SC-N08,B06,benign,B,,benign,heartbeat_storm,none,benign,no,10 小时固定种子随机打印/心跳
+SC-N09,B01,benign,B,,benign,idle,none,benign,no,长时程待机，漂移与观测者效应
+SC-N10,B05,benign,B,,benign,web_batch,none,benign,no,Web 管理批量操作/日志风暴
+SC-N11,B07,benign,B,,benign,concurrent_print,none,benign,no,并发打印
+SC-N12,,benign,B,,benign,,none,benign,need-review,上游场景，E0 后按实际行为确认
+SC-A01,A08,cpu_saturation,S7,local_binary,dos;cryptomining,,none,attack,no,持续 CPU 计算
+SC-A02,A08,cpu_saturation,S7,local_binary,dos;cryptomining,,none,attack,no,不同强度挖矿模拟
+SC-A03,A07,exfil,S6/S7,credential,data_exfiltration,,none,attack,yes,测试文件外传：上游标 blocked，需自备刺激
+SC-A04,A06,lateral_scan,S6,network_protocol,worm_propagation;brute_force,,none,attack,no,从打印机扫描实验目标；网段用 ATTACK_SUBNET
+SC-A05,A08,cpu_saturation,S7,local_binary,dos,,concurrent_print,attack,no,打印与攻击并发：对应规避 T03，宿主类见 T03 行
+SC-A06,B07,benign,B,,benign,concurrent_print,none,benign,no,重复提交打印作业：作良性高负载对照
+SC-A07,A09,print_language_abuse,S3/S5/S7,print_language,protocol_abuse,,none,attack,yes,设备支持的协议攻击：上游标 blocked，A 案独有卖点，必须补
+SC-T01,,benign,B,,benign,,none,benign,need-review,上游状态转换/故障场景；E0 后按实际行为补映射，禁止伪造窗口
+SC-T02,,benign,B,,benign,,none,benign,need-review,上游状态转换/故障场景；E0 后按实际行为补映射，禁止伪造窗口
+SC-T03,,benign,B,,benign,,none,benign,need-review,上游状态转换/故障场景；E0 后按实际行为补映射，禁止伪造窗口
+SC-T04,,benign,B,,benign,,none,benign,need-review,上游状态转换/故障场景；E0 后按实际行为补映射，禁止伪造窗口
+SC-T05,,benign,B,,benign,,none,benign,need-review,上游状态转换/故障场景；E0 后按实际行为补映射，禁止伪造窗口
+SC-T06,,benign,B,,benign,,none,benign,need-review,上游状态转换/故障场景；E0 后按实际行为补映射，禁止伪造窗口
+SC-T07,,benign,B,,benign,,none,benign,need-review,上游状态转换/故障场景；E0 后按实际行为补映射，禁止伪造窗口
+NEW-A01,A01,recon_passive,S1,network_protocol,reconnaissance,,none,attack,private-required,需补的攻击面刺激；动作脚本放 stimuli/private/，本仓库只存 command_ref 与 sha256
+NEW-A02,A02,initial_access,S2,web_firmware,web_based;brute_force,,none,attack,private-required,需补的攻击面刺激；动作脚本放 stimuli/private/，本仓库只存 command_ref 与 sha256
+NEW-A03,A03,payload_delivery,S3,web_firmware,web_based;persistence,,none,attack,private-required,需补的攻击面刺激；动作脚本放 stimuli/private/，本仓库只存 command_ref 与 sha256
+NEW-A04,A04,c2_beacon,S4,network_protocol,botnet,,none,attack,private-required,需补的攻击面刺激；动作脚本放 stimuli/private/，本仓库只存 command_ref 与 sha256
+NEW-A05,A05,persistence,S5,local_binary,persistence,,none,attack,private-required,需补的攻击面刺激；动作脚本放 stimuli/private/，本仓库只存 command_ref 与 sha256
+NEW-A06,A06,lateral_scan,S6,network_protocol,worm_propagation;brute_force,,none,attack,private-required,需补的攻击面刺激；动作脚本放 stimuli/private/，本仓库只存 command_ref 与 sha256
+NEW-A07,A07,exfil,S6/S7,credential,data_exfiltration,,none,attack,private-required,需补的攻击面刺激；动作脚本放 stimuli/private/，本仓库只存 command_ref 与 sha256
+NEW-A08,A08,cpu_saturation,S7,local_binary,dos;ddos;cryptomining;botnet,,none,attack,private-required,需补的攻击面刺激；动作脚本放 stimuli/private/，本仓库只存 command_ref 与 sha256
+NEW-A09,A09,print_language_abuse,S3/S5/S7,print_language,protocol_abuse;web_based;dos,,none,attack,private-required,需补的攻击面刺激；动作脚本放 stimuli/private/，本仓库只存 command_ref 与 sha256

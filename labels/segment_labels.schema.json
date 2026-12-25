@@ -1,0 +1,148 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://example.org/schemas/segment_labels.schema.json",
+  "title": "Stage-labelled segment record for the dual-model MFP dataset",
+  "description": "One record = one lifecycle-stage window. The second-level label MUST be behavior_class, never exploit_id. Bytes are cumulative on the raw side; unit-time normalisation happens in the analysis pipeline. Missing measurements are null, never 0.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "run_id",
+    "device_id",
+    "behavior_class",
+    "lifecycle_stage",
+    "t_start",
+    "t_end",
+    "views_available",
+    "attacker_cmd_hash",
+    "collector_alive",
+    "tamper_flag",
+    "split"
+  ],
+  "properties": {
+    "run_id": {
+      "type": "string",
+      "pattern": "^(D1|D2)_[0-9]{8}_[A-Za-z0-9_]+_r[0-9]{2,3}$",
+      "description": "One immutable directory per run; never overwrite a previous run."
+    },
+    "device_id": { "type": "string", "enum": ["D1", "D2"] },
+    "model": { "type": "string" },
+    "firmware": { "type": "string" },
+    "kernel": { "type": "string" },
+    "day": { "type": "integer", "minimum": 1 },
+    "scenario": { "type": "string" },
+    "exploit_id": {
+      "type": "string",
+      "description": "Metadata only. MUST NOT be used as the grouping key in evaluation."
+    },
+    "attack_surface": {
+      "type": ["string", "null"],
+      "enum": ["print_language", "network_protocol", "web_firmware", "credential", "local_binary", null],
+      "description": "Third label dimension: WHERE the attack entered. Required for attack segments; null for benign. Descriptive only; never a grouping key in evaluation."
+    },
+    "threat_class": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "enum": [
+          "reconnaissance", "brute_force", "web_based", "ddos", "dos",
+          "spoofing", "botnet", "worm_propagation", "cryptomining",
+          "data_exfiltration", "persistence", "protocol_abuse", "benign"
+        ]
+      },
+      "description": "Industry-aligned multi-label COMPATIBILITY VIEW: first 7 groups mirror CICIoT2023 attack classes (with botnet replacing the Mirai family label because no real malware samples are used), the rest are host-side/MFP extensions. NOT the evaluation grouping key (that is behavior_class). Multiple labels are expected: worm / DDoS / botnet / family are different axes, not mutually exclusive. Benign segments use [\"benign\"]. Never assign real malware family names unless E11 real-sample runs are included."
+    },
+    "behavior_class": {
+      "type": "string",
+      "enum": [
+        "recon_passive",
+        "initial_access",
+        "payload_delivery",
+        "c2_beacon",
+        "persistence",
+        "lateral_scan",
+        "exfil",
+        "cpu_saturation",
+        "print_language_abuse",
+        "benign"
+      ],
+      "description": "Primary grouping key. 'benign' is the benign reference class; benign_load carries the subtype."
+    },
+    "lifecycle_stage": {
+      "type": "string",
+      "enum": ["S1", "S2", "S3", "S4", "S5", "S6", "S7", "B"],
+      "description": "B = benign segment with no attack stage."
+    },
+    "t_start": { "type": "number", "description": "Unix epoch seconds, mirror PC clock" },
+    "t_end": { "type": "number", "exclusiveMinimum": 0 },
+    "clock_source": { "type": "string", "default": "mirror-pc-ptp" },
+    "ntp_offset_ms": { "type": ["number", "null"] },
+    "views_available": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": { "type": "string", "enum": ["H", "N", "P", "F", "G"] },
+      "description": "H host /proc, N mirror network metadata, P active probe, F integrity snapshot, G attack-controller ground truth. Case C devices omit H."
+    },
+    "benign_load": {
+      "anyOf": [
+        { "type": "null" },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "type": "string",
+              "enum": ["idle", "print_200p", "large_scan", "firmware_update", "web_batch", "heartbeat_storm", "concurrent_print", "light_print_19p"]
+            },
+            "pages": { "type": ["integer", "null"] },
+            "dpi": { "type": ["integer", "null"] },
+            "size_bytes": { "type": ["integer", "null"] },
+            "clients": { "type": ["integer", "null"] }
+          },
+          "additionalProperties": false
+        }
+      ],
+      "description": "Only populated on benign runs."
+    },
+    "paper_state": {
+      "type": ["string", "null"],
+      "enum": ["has_paper", "paper_out", null],
+      "description": "Device-specific optional signal. Null when unavailable. NEVER used as a multiplicative gate."
+    },
+    "attacker_cmd_hash": {
+      "type": "string",
+      "pattern": "^sha256:",
+      "description": "Plaintext attack commands MUST NOT enter the dataset."
+    },
+    "collector_alive": { "type": "boolean" },
+    "tamper_flag": {
+      "type": ["string", "null"],
+      "enum": [
+        "none",
+        "kill_collector",
+        "forge_proc",
+        "concurrent_print",
+        "low_and_slow",
+        "baseline_poison",
+        "forge_counter",
+        null
+      ]
+    },
+    "split": {
+      "type": "string",
+      "enum": ["calibration", "train", "test"],
+      "description": "Generated by splits/ scripts only; manual per-window assignment is forbidden. D2 is always test."
+    },
+    "notes": { "type": "string" }
+  },
+  "allOf": [
+    {
+      "if": { "properties": { "behavior_class": { "const": "benign" } }, "required": ["behavior_class"] },
+      "then": { "required": ["benign_load"] }
+    },
+    {
+      "if": { "properties": { "behavior_class": { "not": { "const": "benign" } } }, "required": ["behavior_class"] },
+      "then": { "required": ["attack_surface"] }
+    }
+  ]
+}

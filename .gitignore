@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# Large raw telemetry archives & local scratch outputs
+archive/
+figures_out/
+outputs/reproduced_*/
+*.pcap
+*.pcapng
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

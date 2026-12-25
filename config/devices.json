@@ -1,0 +1,74 @@
+{
+  "version": "1.0",
+  "note": "Anonymized hardware topology for double-blind artifact release (RFC 5737 TEST-NET-1 addresses).",
+  "ntp_server": "pool.ntp.org",
+  "mirror": {
+    "capture_iface": "eth0",
+    "mode": "host-capture",
+    "align_tolerance_ms": 100
+  },
+  "devices": {
+    "D1": {
+      "model": "Great Wall M3300X Series",
+      "host": "root@192.0.2.250",
+      "firmware": "V1.3.6470 (May 2024)",
+      "kernel": "Linux 4.4.94 MIPS32 (1 core)",
+      "root": true,
+      "case": "A",
+      "zzlcd_out": true,
+      "port_h": 9502,
+      "role": "discovery",
+      "views": [
+        "H",
+        "N",
+        "P",
+        "F"
+      ]
+    },
+    "D2": {
+      "model": "GreatWall GBM-B202DNW",
+      "host": "root@192.0.2.210",
+      "firmware": "V1.3.1760 (Dec 2022)",
+      "kernel": "Linux 4.9.170 aarch64 (4 cores)",
+      "root": true,
+      "case": "B",
+      "zzlcd_out": false,
+      "port_h": 9501,
+      "role": "held_out",
+      "views": [
+        "H",
+        "N",
+        "P",
+        "F"
+      ]
+    }
+  },
+  "case_matrix": {
+    "A": {
+      "columns": 47,
+      "views": [
+        "H",
+        "N",
+        "P",
+        "F"
+      ]
+    },
+    "B": {
+      "columns": 36,
+      "views": [
+        "H",
+        "N",
+        "P",
+        "F"
+      ]
+    },
+    "C": {
+      "columns": 0,
+      "views": [
+        "N",
+        "P",
+        "F"
+      ]
+    }
+  }
+}

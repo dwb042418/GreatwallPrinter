@@ -1,0 +1,37 @@
+sweep,param,regime,AUPRC,AUROC,TPR@1FP/h,TPR@10FP/h
+horizon_W,10s (1w),D1_multiday_p1,0.9343,0.8999,0.6581,0.7424
+horizon_W,10s (1w),D2_day23_zs,0.9424,0.8229,0.3526,0.5969
+horizon_W,10s (1w),D2_day23_recal,0.9538,0.8537,0.1408,0.698
+horizon_W,30s (3w),D1_multiday_p1,0.9279,0.8911,0.674,0.7167
+horizon_W,30s (3w),D2_day23_zs,0.932,0.7961,0.3478,0.5764
+horizon_W,30s (3w),D2_day23_recal,0.9525,0.8483,0.3141,0.6955
+horizon_W,60s (6w),D1_multiday_p1,0.9279,0.8902,0.6947,0.7179
+horizon_W,60s (6w),D2_day23_zs,0.9324,0.7979,0.3369,0.5764
+horizon_W,60s (6w),D2_day23_recal,0.953,0.8502,0.3069,0.6968
+horizon_W,120s (12w),D1_multiday_p1,0.9302,0.8948,0.6935,0.7179
+horizon_W,120s (12w),D2_day23_zs,0.9328,0.8002,0.3406,0.5788
+horizon_W,120s (12w),D2_day23_recal,0.9533,0.8518,0.3057,0.6968
+js_bins,B=8,D1_multiday_p1,0.9277,0.8899,0.6899,0.7143
+js_bins,B=8,D2_day23_zs,0.9322,0.7979,0.3369,0.5752
+js_bins,B=8,D2_day23_recal,0.9529,0.8499,0.3261,0.6955
+js_bins,B=16,D1_multiday_p1,0.9279,0.8902,0.6947,0.7179
+js_bins,B=16,D2_day23_zs,0.9324,0.798,0.3369,0.5764
+js_bins,B=16,D2_day23_recal,0.953,0.8502,0.3069,0.6968
+js_bins,B=32,D1_multiday_p1,0.9279,0.8901,0.696,0.7167
+js_bins,B=32,D2_day23_zs,0.9326,0.7987,0.3357,0.568
+js_bins,B=32,D2_day23_recal,0.9531,0.8504,0.3069,0.7004
+weight_scale,x0.50,D1_multiday_p1,0.9304,0.8942,0.6862,0.7253
+weight_scale,x0.50,D2_day23_zs,0.9373,0.8124,0.3839,0.5872
+weight_scale,x0.50,D2_day23_recal,0.9534,0.8513,0.2659,0.7052
+weight_scale,x0.75,D1_multiday_p1,0.9291,0.8922,0.6923,0.7179
+weight_scale,x0.75,D2_day23_zs,0.9348,0.8046,0.3502,0.58
+weight_scale,x0.75,D2_day23_recal,0.9532,0.8506,0.3032,0.704
+weight_scale,x1.00,D1_multiday_p1,0.9279,0.8902,0.6947,0.7179
+weight_scale,x1.00,D2_day23_zs,0.9324,0.7979,0.3369,0.5764
+weight_scale,x1.00,D2_day23_recal,0.953,0.8502,0.3069,0.6968
+weight_scale,x1.25,D1_multiday_p1,0.9267,0.8883,0.685,0.7131
+weight_scale,x1.25,D2_day23_zs,0.9299,0.7919,0.3237,0.5463
+weight_scale,x1.25,D2_day23_recal,0.9527,0.8497,0.3117,0.6968
+weight_scale,x1.50,D1_multiday_p1,0.9254,0.8864,0.6813,0.707
+weight_scale,x1.50,D2_day23_zs,0.927,0.7849,0.3201,0.5403
+weight_scale,x1.50,D2_day23_recal,0.9526,0.8494,0.3141,0.6992
