@@ -294,7 +294,7 @@ def render_fig0_framework(out_dir: Path) -> None:
         ax.text(bx + 0.117, 1.26, sl, ha="center", va="center", fontsize=6.4, fontweight="bold", color=ink)
     ax.text(10.82, 1.968, "UDP rescued", ha="center", va="center", fontsize=6.1, fontweight="bold", color=blue_dk)
     arrow(10.45, 1.965, 10.18, 1.88, blue_dk, 0.85)
-    ax.text(11.09, 1.65, "T04\nfloor", ha="center", va="center", fontsize=5.7, style="italic", color=red_dk)
+    ax.text(11.09, 1.65, "T04\nlimit", ha="center", va="center", fontsize=5.7, style="italic", color=red_dk)
     hdash(8.82, 11.37, 1.16)
     ax.text(10.095, 1.04, "Embedded Pareto frontier", ha="center", va="center", fontsize=7.6, fontweight="bold", color=ink)
     ax.plot([9.06, 9.06, 11.24], [0.95, 0.25, 0.25], color=ink, lw=0.8, zorder=3)
@@ -493,7 +493,7 @@ def render_experiment_figures(v5_dir: Path, v2_dir: Path, out_dir: Path) -> None
         for b, v in zip(bars, vals):
             ax1.text(v + 0.015, b.get_y() + b.get_height() / 2, f"{v:.2f}",
                      ha="left", va="center", fontsize=6.1, color=SLATE_DARK, fontweight="bold" if v >= 0.78 else "normal")
-    ax1.text(0.99, 4.02, "Physical Floor\n(<=0.05 all families)", ha="right", va="center", fontsize=6.4, fontweight="bold",
+    ax1.text(0.99, 4.02, "Telemetry Limit\n(<=0.05 all families)", ha="right", va="center", fontsize=6.4, fontweight="bold",
              color=RED_DARK, bbox=dict(boxstyle="round,pad=0.22", facecolor="white", edgecolor=RED_MAIN, lw=0.75))
     ax1.set_yticks(y_pos)
     ax1.set_yticklabels([lbl for _, lbl in t_specs], fontsize=7.3, fontweight="bold")
