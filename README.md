@@ -70,6 +70,7 @@ python -c "from bootstrap import sha256_file; from pathlib import Path; print('p
 │   └── eval_v2_ref/                     # Benign FP attribution & cross-arch axis shift tables
 ├── scripts/
 │   ├── reproduce_from_windows.py        # Fast standalone reproduction from data/ (~15 s, no raw archive needed)
+│   ├── run_level_stats_and_priors.py    # Run-level paired permutation tests, cluster CIs, & low-prior precision
 │   ├── generate_paper_figures.py        # Reproduces all 7 paper figures (PDF + 300 DPI PNG)
 │   ├── run_full_paper_experiments_v5.py # Full end-to-end reproduction from raw Zenodo archive
 │   └── run_e5_ablation_v5.py            # Full raw-archive E5 multi-view ablation
@@ -102,9 +103,10 @@ Reproduces the complete `L0`–`L3d` bidirectional feature-matched ladder (all 6
 
 ```bash
 python scripts/reproduce_from_windows.py
+python scripts/run_level_stats_and_priors.py
 ```
 
-Add `--bootstrap` to recompute 1,000-resample block-bootstrap 95% confidence intervals.
+Add `--bootstrap` to `reproduce_from_windows.py` to recompute 1,000-resample day-block bootstrap 95% confidence intervals. `run_level_stats_and_priors.py` computes 20,000-resample run-level paired permutation tests, 2,000-replicate run-level cluster bootstrap CIs, calibration-run threshold CIs, and low-prevalence (`1%`, `0.1%`) precision & FP/day tables.
 
 ### 4. Reproduce All 7 Paper Figures
 
